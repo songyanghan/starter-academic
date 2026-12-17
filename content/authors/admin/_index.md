@@ -85,6 +85,8 @@ I earned my Ph.D. in Computer Science and Engineering from the University of Con
 My current research interests include large language models, artificial super intelligence, reinforcement learning, and video generation.
 
 ## News
+* [2026/12] Our work "SoL-Pi v2: Agent Swarm and Model Switch for Efficient Long-Horizon Agents" based on RSI is released. Blog: https://nvlabs.github.io/SoL-Pi/v2/ Code: https://github.com/NVlabs/SoL-Pi.
+* [2026/12] Our paper "Polar: Agentic RL on Any Harness at Scale" is accepted by The Fifteenth International Conference on Learning Representations (ICLR 2027). Available on [arxiv](https://arxiv.org/pdf/2605.24220), [code](https://github.com/NVIDIA-NeMo/ProRL-Agent-Server).
 * [2026/09] Our paper "Low-Rank Adaptation for Critic Learning in Off-Policy Reinforcement Learning" is accepted by The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026). Available on [arxiv](https://arxiv.org/pdf/2604.18978).
 * [2026/06] Our paper "Polar: Agentic RL on Any Harness at Scale" is available on [arxiv](https://arxiv.org/pdf/2605.24220), [code](https://github.com/NVIDIA-NeMo/ProRL-Agent-Server).
 * [2026/06] Our paper "Fast-dDrive: Efficient Block-Diffusion VLM for Autonomous Driving" is available on [arxiv](https://arxiv.org/pdf/2605.23163), [code](https://github.com/NVlabs/Fast-dLLM), [website](https://nvlabs.github.io/Fast-dLLM/fast_ddrive/).
